@@ -1,0 +1,2 @@
+[console_scripts]
+shortfilm = shortfilm.cli:app
